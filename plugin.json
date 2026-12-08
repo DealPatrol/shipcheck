@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "shipcheck",
+  "version": "0.1.0",
+  "description": "Ground-truth tools for developers: verify deploys, CI, package releases, DNS, uptime, and dependency vulnerabilities. Proof, not claims.",
+  "author": { "name": "Cole Collins" },
+  "license": "MIT",
+  "homepage": "https://github.com/DealPatrol/shipcheck",
+  "repository": "https://github.com/DealPatrol/shipcheck",
+  "keywords": ["deployment", "ci", "release", "verification", "devops", "monitoring", "security"]
+}
