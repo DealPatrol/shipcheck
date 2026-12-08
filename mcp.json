@@ -3,7 +3,7 @@
   "mcpServers": {
     "shipcheck": {
       "type": "streamable-http",
-      "url": "https://shipcheck.vercel.app/api/mcp"
+      "url": "https://shipcheck-self.vercel.app/api/mcp"
     }
   }
 }
