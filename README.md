@@ -5,6 +5,15 @@ skill). Agents routinely claim "deployed", "tests passed", or "it's live" with
 no evidence. Shipcheck gives a bot real receipts so it can't say "done" without
 proof.
 
+Landing page: https://shipcheck-self.vercel.app · MCP endpoint:
+`https://shipcheck-self.vercel.app/api/mcp`
+
+Claude Code:
+
+```sh
+claude mcp add --transport http shipcheck https://shipcheck-self.vercel.app/api/mcp
+```
+
 ## Tools
 
 | Tool | What it verifies |
@@ -26,6 +35,7 @@ No credentials are needed for public resources. Private GitHub repos require
 - `skills/shipcheck/SKILL.md` — a "definition of done" skill for bots.
 - `server/` — the MCP server, a stateless Next.js route handler
   (`app/api/mcp/route.js`) built with `mcp-handler`, deployed on Vercel.
+  `app/page.js` is a small landing page with install steps.
 
 ## Run it locally
 
